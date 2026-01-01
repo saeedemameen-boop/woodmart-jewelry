@@ -1,0 +1,172 @@
+.card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: var(--transition);
+    border: 1px solid var(--border);
+}
+
+.card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-4px);
+}
+
+.card:hover .actions {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.imageWrapper {
+    position: relative;
+    padding: 20px;
+    background: var(--background-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 180px;
+}
+
+.discountBadge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--danger);
+    color: var(--white);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    z-index: 2;
+}
+
+.image {
+    object-fit: contain;
+    transition: var(--transition);
+}
+
+.card:hover .image {
+    transform: scale(1.05);
+}
+
+.actions {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateX(-10px) translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.actionBtn {
+    width: 36px;
+    height: 36px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-secondary);
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.actionBtn:hover {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+.content {
+    padding: 16px;
+    text-align: center;
+}
+
+.name {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    display: block;
+    margin-bottom: 8px;
+    transition: var(--transition);
+}
+
+.name:hover {
+    color: var(--primary);
+}
+
+.rating {
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    margin-bottom: 10px;
+}
+
+.star {
+    color: var(--border);
+    font-size: 0.9rem;
+}
+
+.star.filled {
+    color: #ffc107;
+}
+
+.priceWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.price {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.oldPrice {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    text-decoration: line-through;
+}
+
+.addToCart {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--background);
+    color: var(--secondary);
+    border-radius: var(--radius-md);
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: var(--transition);
+    border: 1px solid var(--border);
+}
+
+.addToCart:hover {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+@media (max-width: 576px) {
+    .imageWrapper {
+        min-height: 140px;
+        padding: 15px;
+    }
+
+    .content {
+        padding: 12px;
+    }
+
+    .name {
+        font-size: 0.85rem;
+    }
+
+    .price {
+        font-size: 0.9rem;
+    }
+}

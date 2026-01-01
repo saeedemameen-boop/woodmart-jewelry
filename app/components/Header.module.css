@@ -1,0 +1,249 @@
+.topBar {
+    background: var(--secondary);
+    color: var(--white);
+    font-size: 0.8rem;
+    padding: 8px 0;
+}
+
+.topBarContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topBarLeft {
+    display: flex;
+    gap: 16px;
+}
+
+.topBarLeft a {
+    color: var(--white);
+    opacity: 0.8;
+    transition: var(--transition);
+}
+
+.topBarLeft a:hover {
+    opacity: 1;
+    color: var(--primary-light);
+}
+
+/* Header */
+.header {
+    background: var(--background-light);
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--shadow-sm);
+}
+
+.headerContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logoIcon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+}
+
+.logoText {
+    display: flex;
+    flex-direction: column;
+}
+
+.logoTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--secondary);
+}
+
+.logoSubtitle {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+/* Navigation */
+.nav {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    padding-right: 40px;
+}
+
+.navList {
+    display: flex;
+    gap: 32px;
+}
+
+.navLink {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 500;
+    color: var(--text-primary);
+    padding: 8px 0;
+    position: relative;
+}
+
+.navLink::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: var(--transition);
+}
+
+.navLink:hover::after {
+    width: 100%;
+}
+
+.navLink:hover {
+    color: var(--primary);
+}
+
+.hasSubmenu {
+    position: relative;
+}
+
+/* Header Left */
+.headerLeft {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.cartBtn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--primary);
+    color: var(--white);
+    padding: 10px 16px;
+    border-radius: var(--radius-md);
+    position: relative;
+}
+
+.cartBtn:hover {
+    background: var(--primary-dark);
+    color: var(--white);
+}
+
+.cartBadge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: var(--danger);
+    color: var(--white);
+    font-size: 0.7rem;
+    width: 20px;
+    height: 20px;
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cartLabel {
+    font-size: 0.85rem;
+}
+
+.phone {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.phoneNumber {
+    font-weight: 600;
+    color: var(--secondary);
+    font-size: 1.1rem;
+    direction: ltr;
+}
+
+.phoneLabel {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+/* Search Overlay */
+.searchOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.searchBox {
+    background: var(--white);
+    padding: 16px;
+    border-radius: var(--radius-lg);
+    display: flex;
+    width: 90%;
+    max-width: 600px;
+}
+
+.searchBox input {
+    flex: 1;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.searchBox button {
+    background: var(--primary);
+    color: var(--white);
+    padding: 12px 20px;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .nav {
+        display: none;
+    }
+
+    .phone {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .topBar {
+        display: none;
+    }
+
+    .logoTitle {
+        font-size: 1rem;
+    }
+
+    .logoSubtitle {
+        display: none;
+    }
+}
